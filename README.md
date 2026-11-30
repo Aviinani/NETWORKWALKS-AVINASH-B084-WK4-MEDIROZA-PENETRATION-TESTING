@@ -1,9 +1,11 @@
 # Network Walks – Week 4: Mediroza Penetration Testing Project
 
+**Intern Name:** Avinash Chilamathuru  
 **Internship:** Network Walks Cybersecurity Internship  
 **Project:** Mediroza General Hospital – Penetration Testing  
 **Batch ID:** B084  
 **Date:** 30 November 2026  
+
 **Tools Used:** Network Walks Hash Calculator, Network Walks Password Cracker, QPDF, ExifTool, Wget, Grep, Kali Linux
 
 ---
